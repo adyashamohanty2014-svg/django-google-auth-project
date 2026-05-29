@@ -9,7 +9,7 @@
 - Python
 - Django
 - HTML/CSS
-- SQLite
+
 
 ## Run Locally
 python manage.py runserver
